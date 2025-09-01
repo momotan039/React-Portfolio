@@ -8,6 +8,11 @@ type ProjectType={
 }
     const projects: ProjectType[] = [
         {
+          title: 'Photographer Theme',
+          thumbnail: 'images/photographer.png',
+          preview: 'https://mohamad-taha.com/portfolio/wordpress/photographer',
+        },
+        {
           title: 'Restaurant Café Food Theme',
           thumbnail: 'images/Restaurant2.png',
           preview: 'https://mohamad-taha.com/portfolio/wordpress/restaurant-wp',

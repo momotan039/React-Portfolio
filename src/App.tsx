@@ -9,6 +9,7 @@ import Experience from './components/landing-page/Experience'
 import Testimonials from './components/landing-page/Testimonials'
 import Services from './components/landing-page/Services'
 import AOSProvider from './components/AOSProvider'
+import SwimmingSkills from './components/landing-page/SwimmingSkills'
 
 function App() {
   const onLoadApp=()=>{
@@ -89,7 +90,7 @@ function changeSelectedItemWhileScrolling(){
       <About/>
       <Experience/>
       <Testimonials/>
-      <Skills/>
+      <SwimmingSkills/>
       <Projects/>
       <Services/>
       <Contact/>
